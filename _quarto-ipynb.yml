@@ -1,0 +1,7 @@
+# -*- yaml -*-
+# Render Jupyter notebooks
+project:
+  render:
+    - representation_learning/labs/representation_learning.qmd
+  post-render:  # Remove <!-- --> blocks and hide source_hidden blocks
+    - scripts/post-render.sh

@@ -1,0 +1,7 @@
+# -*- yaml -*-
+# Render to html
+project:
+  render:
+    - index.qmd
+    - representation_learning/index.qmd
+    - representation_learning/labs/representation_learning.qmd

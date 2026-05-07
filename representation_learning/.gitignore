@@ -1,0 +1,12 @@
+media/Tex
+media/texts
+media/Tex
+*partial_movie_files*
+lecture_files
+_extensions
+.stamps
+.rendered
+lecture.html
+labs/data
+labs/media
+*.ipynb
